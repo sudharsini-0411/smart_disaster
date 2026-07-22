@@ -1,0 +1,82 @@
+╔══════════════════════════════════════════════════════════════╗
+║                                                              ║
+║     SMART DISASTER RESPONSE SYSTEM - STARTUP GUIDE           ║
+║                                                              ║
+╚══════════════════════════════════════════════════════════════╝
+
+┌──────────────────────────────────────────────────────────────┐
+│  STEP 1: START BACKEND                                       │
+└──────────────────────────────────────────────────────────────┘
+
+   👉 Double-click: start-backend.bat
+
+   Wait for:
+   ✅ "Server is running on port 5000"
+   ✅ "Connected to MongoDB Atlas"
+
+   ⚠️  KEEP THIS WINDOW OPEN!
+
+
+┌──────────────────────────────────────────────────────────────┐
+│  STEP 2: START FRONTEND (New Window)                         │
+└──────────────────────────────────────────────────────────────┘
+
+   👉 Double-click: start-frontend.bat
+
+   Wait for:
+   ✅ "Compiled successfully!"
+   ✅ Browser opens automatically
+
+
+┌──────────────────────────────────────────────────────────────┐
+│  STEP 3: REGISTER                                            │
+└──────────────────────────────────────────────────────────────┘
+
+   1. Click "Sign Up" (top right)
+   2. Fill form:
+      • Name: Your Name
+      • Email: your@email.com
+      • Password: password123
+      • Phone: 1234567890
+      • Role: User / Admin / Team Member
+   3. Click "Sign Up"
+
+
+┌──────────────────────────────────────────────────────────────┐
+│  TROUBLESHOOTING                                             │
+└──────────────────────────────────────────────────────────────┘
+
+   ❌ "Network Error"
+   → Backend not running
+   → Start backend first!
+
+   ❌ "Registration failed"
+   → Check backend console for errors
+   → Email might already exist
+
+   ❌ Backend won't start
+   → Check internet connection
+   → MongoDB Atlas must be accessible
+
+
+┌──────────────────────────────────────────────────────────────┐
+│  QUICK TEST                                                  │
+└──────────────────────────────────────────────────────────────┘
+
+   Backend running?
+   → Open: http://localhost:5000
+   → Should see: {"status":"online"}
+
+   Frontend running?
+   → Open: http://localhost:3000
+   → Should see: Landing page
+
+
+╔══════════════════════════════════════════════════════════════╗
+║                                                              ║
+║  🎉 READY TO USE!                                            ║
+║                                                              ║
+║  Frontend: http://localhost:3000                            ║
+║  Backend:  http://localhost:5000                            ║
+║                                                              ║
+╚══════════════════════════════════════════════════════════════╝
