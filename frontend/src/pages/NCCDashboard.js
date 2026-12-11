@@ -1,10 +1,8 @@
-import React, { useState, useEffect, useContext, useCallback } from 'react';
-import { AuthContext } from '../context/AuthContext';
+import React, { useState, useEffect, useCallback } from 'react';
 import { getStorageItem, setStorageItem } from '../services/mockData';
 import { toast } from 'react-toastify';
 
 const NCCDashboard = () => {
-  const { user: _user } = useContext(AuthContext);
   const [assignments, setAssignments] = useState([]);
 
   const loadAssignments = useCallback(() => {
