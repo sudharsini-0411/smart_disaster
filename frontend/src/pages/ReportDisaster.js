@@ -37,7 +37,7 @@ const ReportDisaster = () => {
   const [aiPrediction, setAiPrediction] = useState(null);
   const [showVideoCall, setShowVideoCall] = useState(false);
   const [selectedTeamForCall, setSelectedTeamForCall] = useState(null);
-  const [mediaFiles, setMediaFiles] = useState([]);
+  const [_mediaFiles, setMediaFiles] = useState([]);
   const [mediaPreviews, setMediaPreviews] = useState([]);
 
   const handleMediaChange = (e) => {
@@ -57,7 +57,6 @@ const ReportDisaster = () => {
 
   useEffect(() => {
     initializeStorage();
-    // Initialize PWA features
     NotificationService.registerServiceWorker();
     NotificationService.requestPermission();
   }, []);

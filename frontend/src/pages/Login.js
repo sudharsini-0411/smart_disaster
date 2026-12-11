@@ -25,7 +25,7 @@ const Login = () => {
       };
       autoLogin();
     }
-  }, []);
+  }, [login, navigate, location.state]);
 
   const handleSubmit = async (e) => {
     e.preventDefault();

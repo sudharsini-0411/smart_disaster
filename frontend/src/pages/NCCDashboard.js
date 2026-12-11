@@ -1,17 +1,13 @@
-import React, { useState, useEffect, useContext } from 'react';
+import React, { useState, useEffect, useContext, useCallback } from 'react';
 import { AuthContext } from '../context/AuthContext';
 import { getStorageItem, setStorageItem } from '../services/mockData';
 import { toast } from 'react-toastify';
 
 const NCCDashboard = () => {
-  const { user } = useContext(AuthContext);
+  const { user: _user } = useContext(AuthContext);
   const [assignments, setAssignments] = useState([]);
 
-  useEffect(() => {
-    loadAssignments();
-  }, []);
-
-  const loadAssignments = () => {
+  const loadAssignments = useCallback(() => {
     const allAssignments = getStorageItem('assignments') || [];
     const disasters = getStorageItem('disasters') || [];
     
@@ -21,7 +17,11 @@ const NCCDashboard = () => {
     }).filter(a => a.disaster);
 
     setAssignments(myAssignments.sort((a, b) => new Date(b.assignedAt) - new Date(a.assignedAt)));
-  };
+  }, []);
+
+  useEffect(() => {
+    loadAssignments();
+  }, [loadAssignments]);
 
   const updateStatus = (assignmentId, newStatus) => {
     const allAssignments = getStorageItem('assignments') || [];

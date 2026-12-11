@@ -4,7 +4,7 @@ import { FiVideo, FiVideoOff, FiMic, FiMicOff, FiPhone } from 'react-icons/fi';
 const VideoCall = ({ teamId, onClose }) => {
   const [isVideoOn, setIsVideoOn] = useState(true);
   const [isAudioOn, setIsAudioOn] = useState(true);
-  const [isConnected, setIsConnected] = useState(false);
+  const [isConnected] = useState(false);
   const localVideoRef = useRef();
   const remoteVideoRef = useRef();
   const localStreamRef = useRef();
